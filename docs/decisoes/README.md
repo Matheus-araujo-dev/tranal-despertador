@@ -111,6 +111,13 @@ porquê em [`../SPEC.md`](../SPEC.md):
 - **As cores são as do app, com os números medidos**: o laranja continua sendo
   a identidade do Tranal; a correção foi no **valor**, não na paleta.
 
+- **Paleta oficial (31/12/2026, substitui o laranja das duas notas acima)**: o
+  dono decidiu que os softwares dele usam só preto, branco, cinza, amarelo e
+  dourado, com vermelho só em erro e verde só em sucesso (`dec-1f3d3885f9`). O
+  destaque passou a dourado: `rgb(232, 185, 35)` em texto e ícone (11,4:1 no
+  preto), `rgb(133, 100, 0)` no botão (5,5:1) e `rgb(145, 110, 0)` no *hover*
+  (4,7:1). O ícone acompanha.
+
 ## Riscos em aberto
 
 | ID | Risco | Situação |

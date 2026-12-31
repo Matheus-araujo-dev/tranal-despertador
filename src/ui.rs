@@ -52,16 +52,12 @@ impl Tema {
     /// Cinza fraco (3,1:1 no cartão — Sentinel Faint, ajustado para WCAG).
     #[allow(dead_code)]
     pub const APAGADO: Color32 = Color32::from_rgb(95, 95, 95);
-    /// Laranja de destaque: texto, bordas e ícones (7,5:1 no fundo).
-    pub const ACCENT: Color32 = Color32::from_rgb(255, 138, 40);
-    /// Laranja de preenchimento: fundo de botão com texto branco (5,2:1).
-    pub const ACCENT_FORTE: Color32 = Color32::from_rgb(194, 65, 12);
-    /// Laranja do botão primário no hover (4,7:1 com texto branco).
-    ///
-    /// Antes era `rgb(214, 82, 16)`, que dava **4,14:1** com o texto branco —
-    /// abaixo dos 4,5:1 da WCAG AA. O gate de qualidade achou isso; o valor
-    /// agora é o mais claro que ainda passa no AA.
-    pub const ACCENT_CLARO: Color32 = Color32::from_rgb(203, 72, 9);
+    /// Dourado de destaque: texto, bordas e ícones (11,4:1 no fundo).
+    pub const ACCENT: Color32 = Color32::from_rgb(232, 185, 35);
+    /// Dourado escuro de preenchimento: fundo de botão com texto branco (5,5:1).
+    pub const ACCENT_FORTE: Color32 = Color32::from_rgb(133, 100, 0);
+    /// Dourado do botão primário no hover (4,7:1 com texto branco).
+    pub const ACCENT_CLARO: Color32 = Color32::from_rgb(145, 110, 0);
     /// Verde de confirmação (8,2:1 no fundo).
     pub const VERDE: Color32 = Color32::from_rgb(56, 190, 118);
     /// Vermelho de alerta (6,6:1 no fundo).
@@ -1091,8 +1087,8 @@ mod testes {
             ("texto fraco no fundo", Tema::TEXTO_FRACO, Tema::FUNDO),
             ("texto fraco no cartão", Tema::TEXTO_FRACO, Tema::PAINEL),
             ("texto fraco no controle", Tema::TEXTO_FRACO, Tema::PAINEL_ALTO),
-            ("laranja no fundo", Tema::ACCENT, Tema::FUNDO),
-            ("laranja no cartão", Tema::ACCENT, Tema::PAINEL),
+            ("dourado no fundo", Tema::ACCENT, Tema::FUNDO),
+            ("dourado no cartão", Tema::ACCENT, Tema::PAINEL),
             ("verde no cartão", Tema::VERDE, Tema::PAINEL),
             ("vermelho no cartão", Tema::VERMELHO, Tema::PAINEL),
             ("tinta no botão branco", Tema::TINTA, Tema::TEXTO),

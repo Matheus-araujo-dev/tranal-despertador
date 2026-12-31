@@ -1,4 +1,4 @@
-//! O desenho do ícone do Tranal (o despertador laranja).
+//! O desenho do ícone do Tranal (o despertador dourado).
 //!
 //! O desenho é feito em código, sem arquivo de imagem: o app não carrega
 //! imagem nenhuma, e um PNG embutido seria um arquivo a mais para manter.
@@ -20,8 +20,8 @@ use std::path::Path;
 pub fn desenhar(lado: u32) -> Vec<u8> {
     let n = lado as usize;
 
-    let laranja: [u8; 4] = [255, 138, 40, 255];
-    let laranja_escuro: [u8; 4] = [194, 65, 12, 255];
+    let dourado: [u8; 4] = [232, 185, 35, 255];
+    let dourado_escuro: [u8; 4] = [133, 100, 0, 255];
     let claro: [u8; 4] = [245, 245, 245, 255];
 
     // As medidas do desenho são escritas para 64 pixels; em um quadrado
@@ -42,11 +42,11 @@ pub fn desenhar(lado: u32) -> Vec<u8> {
 
             // Corpo do relógio.
             if d <= 22.0 * escala {
-                cor = Some(laranja);
+                cor = Some(dourado);
             }
             // Moldura um pouco mais escura na borda.
             if d > 18.0 * escala && d <= 22.0 * escala {
-                cor = Some(laranja_escuro);
+                cor = Some(dourado_escuro);
             }
             // Ponteiros: um para cima, outro para a direita.
             let upwards = dx.abs() < 1.6 * escala && dy < 0.0 && d > 3.0 * escala;
@@ -58,13 +58,13 @@ pub fn desenhar(lado: u32) -> Vec<u8> {
             let badalo = (22.0..=27.5).contains(&(d / escala))
                 && (35.0..=80.0).contains(&angulo.abs());
             if badalo {
-                cor = Some(laranja_escuro);
+                cor = Some(dourado_escuro);
             }
             // Os dois pés.
             let pes = (20.0..=26.0).contains(&(dy / escala))
                 && (11.0..=17.0).contains(&(dx.abs() / escala));
             if pes {
-                cor = Some(laranja_escuro);
+                cor = Some(dourado_escuro);
             }
 
             if let Some([r, g, b, a]) = cor {
@@ -177,13 +177,13 @@ mod testes {
     }
 
     #[test]
-    fn o_desenho_tem_o_laranja_do_app() {
+    fn o_desenho_tem_o_dourado_do_app() {
         let rgba = desenhar(64);
-        let laranja = rgba
+        let dourado = rgba
             .chunks(4)
-            .filter(|p| p[0] == 255 && p[1] == 138 && p[2] == 40 && p[3] == 255)
+            .filter(|p| p[0] == 232 && p[1] == 185 && p[2] == 35 && p[3] == 255)
             .count();
-        assert!(laranja > 300, "o corpo do despertador sumiu: {laranja} pixels");
+        assert!(dourado > 300, "o corpo do despertador sumiu: {dourado} pixels");
     }
 
     #[test]

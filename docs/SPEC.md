@@ -472,7 +472,7 @@ digitável**, números **inteiros** e a biblioteca de sons do dono.
   espaçamento (4/8/12/16), raios, tipografia e os componentes (cartão, botão
   primário/neutro/fantasma/perigo, chip, interruptor, campo de texto, campo de
   hora, seletor segmentado, seletor múltiplo, slider inteiro).
-  Duas variações de laranja e vermelho: uma **clara** para texto e bordas
+  Duas variações de dourado e vermelho: uma **clara** para texto e bordas
   (8:1 no fundo) e outra **escura** para preenchimento de botão, para o texto
   branco em cima dela chegar a 4.5:1 (AA).
 - **`src/hora.rs`** — interpretação do que foi digitado: `0730`, `07:30` e `730`
@@ -574,7 +574,7 @@ nem ícone na bandeja**. Esta seção é o registro do que foi feito.
 
 O ícone é criado com a biblioteca `tray-icon` (que não depende de `winit` e
 não conflita com a versão de `windows-sys` do projeto). O desenho é feito em
-código (um despertador laranja de 64×64, em `src/icone.rs`), sem arquivo de
+código (um despertador dourado de 64×64, em `src/icone.rs`), sem arquivo de
 imagem no repositório.
 
 Regras do Windows que a implementação respeita:
@@ -718,7 +718,7 @@ da casa. O que foi trazido:
 
 **O que não foi adotado, de propósito:**
 
-- **A paleta.** O Sentinel é monocromático; o Tranal Despertador tem laranja
+- **A paleta.** O Sentinel é monocromático; o Tranal Despertador tem dourado
   como acento, já validado na WCAG AA (7,1:1 no texto e 5,2:1 no
   preenchimento de botão) e aprovado pelo owner. A *estrutura* do layout foi
   adotada, não a paleta — trocar a cor mudaria a identidade do app sem
