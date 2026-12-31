@@ -380,7 +380,7 @@ impl TranalApp {
                 ui.horizontal(|ui| {
                     ui.spacing_mut().item_spacing.x = 8.0;
 
-                    // Indicador de cor accent (ponto laranja)
+                    // Indicador de cor accent (ponto dourado)
                     let (rect, _) = ui.allocate_exact_size(
                         egui::vec2(8.0, 8.0),
                         egui::Sense::hover(),

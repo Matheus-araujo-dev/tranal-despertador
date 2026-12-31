@@ -321,7 +321,7 @@ fn abrir_janela() {
     crate::instancia::mostrar_janela_existente();
 }
 
-/// O desenho do ícone: um despertador de mesa, em laranja do app.
+/// O desenho do ícone: um despertador de mesa, em dourado do app.
 ///
 /// O desenho mora em `crate::icone` (o mesmo que vira arquivo `.ico` para os
 /// atalhos do instalador).
@@ -354,13 +354,13 @@ mod testes {
     }
 
     #[test]
-    fn o_icone_tem_o_laranja_do_app() {
+    fn o_icone_tem_o_dourado_do_app() {
         let (rgba, _) = icone();
-        let laranja = rgba
+        let dourado = rgba
             .chunks(4)
-            .filter(|p| p[0] == 255 && p[1] == 138 && p[2] == 40 && p[3] == 255)
+            .filter(|p| p[0] == 232 && p[1] == 185 && p[2] == 35 && p[3] == 255)
             .count();
-        assert!(laranja > 300, "o corpo do despertador sumiu: {laranja} pixels");
+        assert!(dourado > 300, "o corpo do despertador sumiu: {dourado} pixels");
     }
 
     #[test]

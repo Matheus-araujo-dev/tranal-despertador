@@ -25,7 +25,7 @@ embarcado) e o agendamento **dorme** até o próximo evento.
   preenchido quando você clica em “Novo despertador”.
 - **Continua tocando com a janela fechada** (a janela minimiza; o app segue
   rodando).
-- **Fica na bandeja do Windows**: o ícone do despertador laranja fica na área
+- **Fica na bandeja do Windows**: o ícone do despertador dourado fica na área
   de notificação (o app se promove sozinho — o Windows 11 esconde ícone
   novo). Clique esquerdo abre a janela; clique direito abre o menu
   (“Abrir o Tranal” / “Sair”).
@@ -36,7 +36,7 @@ embarcado) e o agendamento **dorme** até o próximo evento.
   32 px de margem, os cartões têm 20 px de respiro interno e a ação
   principal (“+ Novo despertador”) fica na linha do título da página. O
   layout segue a referência do **Tranal Sentinel** (cards com `Padding 20`,
-  hierarquia H1/Hero/Label/Sub, números em monoespaçada), com a paleta laranja
+  hierarquia H1/Hero/Label/Sub, números em monoespaçada), com a paleta dourada
   do app, que já passa na WCAG AA.
 - **Cartão do despertador em três linhas**: a hora com o nome e o
   interruptor, as etiquetas (“Todo dia”, o som, “100% no aparelho”, o
@@ -45,8 +45,8 @@ embarcado) e o agendamento **dorme** até o próximo evento.
 - **Contraste medido por teste**: um teste do próprio app calcula a razão de
   contraste de **todos** os pares de cor em uso (texto ≥ 4,5:1 e borda de
   etiqueta ≥ 3:1, como manda a WCAG AA). Ele já pegou uma violação real — o
-  *hover* do botão principal, que estava em 4,14:1 — e o laranja foi
-  ajustado para 4,70:1.
+  *hover* do botão principal, que estava em 4,14:1 — e a cor foi
+  ajustada; o dourado de hoje dá 4,7:1.
 
 ## Instalar
 
@@ -128,7 +128,7 @@ O binário é único: não tem servidor, nem banco, nem serviço. Os dados ficam
 | `src/device_volume.rs` | volume do aparelho (Core Audio) e início automático com o Windows |
 | `src/tray.rs` | ícone na bandeja do Windows, promoção automática e o clique que reabre a janela |
 | `src/tray_menu.rs` | o menu de contexto da bandeja (nativo do Windows, ancorado acima da barra de tarefas) |
-| `src/icone.rs` | o desenho do despertador laranja (bandeja, barra de título e `.ico` dos atalhos) |
+| `src/icone.rs` | o desenho do despertador dourado (bandeja, barra de título e `.ico` dos atalhos) |
 | `src/model.rs` | modelo de dados (JSON legível) |
 | `src/hora.rs` | interpretação do horário digitado |
 
